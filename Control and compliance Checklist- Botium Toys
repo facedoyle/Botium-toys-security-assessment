@@ -1,0 +1,125 @@
+# Controls and compliance checklist
+
+
+
+# Controls and Compliance Checklist
+
+## Controls Assessment Checklist
+
+*Does Botium Toys currently have this control in place?*
+
+| Yes | No | Control |
+|-----|----|----- |
+|     | X  | Least Privilege |
+|     | X  | Disaster recovery plans |
+| X   |    | Password policies |
+|     | X  | Separation of duties |
+| X   |    | Firewall |
+|     | X  | Intrusion detection system (IDS) |
+|     | X  | Backups |
+| X   |    | Antivirus software |
+| X   |    | Manual monitoring, maintenance, and intervention for legacy systems |
+|     | X  | Encryption |
+|     | X  | Password management system |
+| X   |    | Locks (offices, storefront, warehouse) |
+| X   |    | Closed-circuit television (CCTV) surveillance |
+| X   |    | Fire detection/prevention (fire alarm, sprinkler system, etc.) |
+
+---
+
+## Compliance Checklist
+
+*Does Botium Toys currently adhere to this compliance best practice?*
+
+### Payment Card Industry Data Security Standard (PCI DSS)
+
+| Yes | No | Best practice |
+|-----|----|----- |
+|     | X  | Only authorized users have access to customers' credit card information |
+|     | X  | Credit card information is stored, accepted, processed, and transmitted internally, in a secure environment |
+|     | X  | Implement data encryption procedures to better secure credit card transaction touchpoints and data |
+|     | X  | Adopt secure password management policies |
+
+### General Data Protection Regulation (GDPR)
+
+| Yes | No | Best practice |
+|-----|----|----- |
+|     | X  | E.U. customers' data is kept private/secured |
+| X   |    | There is a plan in place to notify E.U. customers within 72 hours if their data is compromised/there is a breach |
+|     | X  | Ensure data is properly classified and inventoried |
+| X   |    | Enforce privacy policies, procedures, and processes to properly document and maintain data |
+
+### System and Organizations Controls (SOC type 1, SOC type 2)
+
+| Yes | No | Best practice |
+|-----|----|----- |
+|     | X  | User access policies are established |
+|     | X  | Sensitive data (PII/SPII) is confidential/private |
+| X   |    | Data integrity ensures the data is consistent, complete, accurate, and has been validated |
+| X   |    | Data is available to individuals authorized to access it |
+
+---
+
+## Summary
+
+**Controls Assessment:** 7 of 14 controls implemented (50%)
+
+**Compliance Assessment:**
+- **PCI DSS:** 0 of 4 requirements met (0%)
+- **GDPR:** 2 of 4 requirements met (50%)
+- **SOC:** 2 of 4 requirements met (50%)
+
+**Overall Risk Level:** High (8/10) - Immediate action required
+
+---
+
+**Recommendations (optional): 
+
+**Critical Immediate Actions**: 
+Implement least privilege access controls to prevent unauthorized access to sensitive customer data (PII/SPII and credit card information). Deploy encryption for all payment card data to meet PCI DSS requirements. Establish disaster recovery plans and data backups to ensure business continuity.
+
+**Essential Security Controls**:
+Install intrusion detection systems and centralized password management to strengthen security posture. Conduct comprehensive asset inventory and classification to support proper data governance and regulatory compliance.
+
+**Compliance Requirements**: 
+Restrict data access to authorized personnel only and establish regular maintenance schedules for legacy systems to reduce operational risk and meet SOC/GDPR standards.
+
+**Risk if not implemented**:
+Continued high risk (8/10) of data breaches, regulatory fines, business disruption, and potential loss of customer trust due to inadequate security controls and non-compliance with industry standards.
+
+**Immediate/Critical Actions (Risk Score: 8/10)**
+
+**Access Control & Data Security:**
+
+* Implement least privilege access controls to restrict employee access to only data required for their job functions  
+* Establish role-based access controls and separation of duties policies  
+* Deploy encryption for all customer credit card data at rest and in transit  
+* Install and configure a centralized password management system with enforced complexity requirements
+
+**Business Continuity:**
+
+* Develop and test disaster recovery plans immediately  
+* Implement regular data backup procedures with offsite storage  
+* Install an intrusion detection system (IDS) for threat monitoring
+
+### **Short-term Actions (30-90 days)**
+
+**Asset & Data Management:**
+
+* Conduct comprehensive asset inventory and classification  
+* Establish regular maintenance schedules for legacy systems with clear intervention procedures  
+* Update password policy to meet current security standards (minimum 8 characters, complexity requirements)
+
+**Compliance Alignment:**
+
+* Review and strengthen data classification processes for GDPR compliance  
+* Audit current privacy policies to ensure they address all regulatory requirements
+
+### **Ongoing/Long-term**
+
+**Monitoring & Maintenance:**
+
+* Implement continuous monitoring procedures for all security controls  
+* Establish regular compliance audits and risk assessments  
+* Provide security awareness training for all employees
+
